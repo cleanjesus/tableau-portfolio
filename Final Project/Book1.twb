@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8' ?>
 
 <!-- build 20262.26.0708.1337                               -->
-<workbook _.fcp.WorkbookFingerprinting.true...author-id='46927d3694cfdfa52e6b16d08b091f76862d7c4734a1d3ade2efb5d71d582d69' _.fcp.WorkbookFingerprinting.true...creator-author-id='46927d3694cfdfa52e6b16d08b091f76862d7c4734a1d3ade2efb5d71d582d69' _.fcp.WorkbookFingerprinting.true...creator-license-type='public' _.fcp.WorkbookFingerprinting.true...creator-machine-id='9f2b8a1d8480f641b0833b5ae8b77ba6913710c02b2d46961e0c0632a87b41c9' _.fcp.WorkbookFingerprinting.true...license-type='public' _.fcp.WorkbookFingerprinting.true...machine-id='9f2b8a1d8480f641b0833b5ae8b77ba6913710c02b2d46961e0c0632a87b41c9' original-version='18.1' source-build='2026.2.1 (20262.26.0708.1337)' source-platform='mac' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+<workbook _.fcp.WorkbookFingerprinting.true...author-id='46927d3694cfdfa52e6b16d08b091f76862d7c4734a1d3ade2efb5d71d582d69' _.fcp.WorkbookFingerprinting.true...creator-author-id='46927d3694cfdfa52e6b16d08b091f76862d7c4734a1d3ade2efb5d71d582d69' _.fcp.WorkbookFingerprinting.true...creator-license-type='public' _.fcp.WorkbookFingerprinting.true...creator-machine-id='9f2b8a1d8480f641b0833b5ae8b77ba6913710c02b2d46961e0c0632a87b41c9' _.fcp.WorkbookFingerprinting.true...license-type='public' _.fcp.WorkbookFingerprinting.true...machine-id='9f2b8a1d8480f641b0833b5ae8b77ba6913710c02b2d46961e0c0632a87b41c9' original-version='18.1' source-build='2026.2.1 (20262.26.0708.1337)' source-platform='mac' version='18.1' xml:base='https://public.tableau.com' xmlns:user='http://www.tableausoftware.com/xml/user'>
   <document-format-change-manifest>
     <AnimationOnByDefault />
     <MarkAnimation />
@@ -15,132 +15,17 @@
     <WindowsPersistSimpleIdentifiers />
     <_.fcp.WorkbookFingerprinting.true...WorkbookFingerprinting />
   </document-format-change-manifest>
+  <repository-location id='Book1_17973947890910' path='/workbooks' revision='1.0' />
   <preferences>
     <preference name='ui.encoding.shelf.height' value='24' />
     <preference name='ui.shelf.height' value='26' />
   </preferences>
   <datasources>
-    <datasource caption='telecom_zipcode_population' inline='true' name='federated.1vkdczy03jitfr0zzv4eh1423lyn' version='18.1'>
-      <connection class='federated'>
-        <named-connections>
-          <named-connection caption='telecom_zipcode_population' name='textscan.1vrusr603q9vlq1emsl290mvrr6s'>
-            <connection class='textscan' directory='/Users/jesus/Documents/CECS 450/repos/tableau-portfolio/Final Project/data' filename='telecom_zipcode_population.csv' password='' server='' />
-          </named-connection>
-        </named-connections>
-        <relation connection='textscan.1vrusr603q9vlq1emsl290mvrr6s' name='telecom_zipcode_population.csv' table='[telecom_zipcode_population#csv]' type='table'>
-          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
-            <column datatype='integer' name='Zip Code' ordinal='0' />
-            <column datatype='integer' name='Population' ordinal='1' />
-          </columns>
-        </relation>
-        <metadata-records>
-          <metadata-record class='capability'>
-            <remote-name />
-            <remote-type>0</remote-type>
-            <parent-name>[telecom_zipcode_population.csv]</parent-name>
-            <remote-alias />
-            <aggregation>Count</aggregation>
-            <contains-null>true</contains-null>
-            <attributes>
-              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
-              <attribute datatype='string' name='collation'>&quot;en_US&quot;</attribute>
-              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
-              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
-              <attribute datatype='string' name='locale'>&quot;en_US&quot;</attribute>
-              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
-            </attributes>
-          </metadata-record>
-          <metadata-record class='column'>
-            <remote-name>Zip Code</remote-name>
-            <remote-type>20</remote-type>
-            <local-name>[Zip Code]</local-name>
-            <parent-name>[telecom_zipcode_population.csv]</parent-name>
-            <remote-alias>Zip Code</remote-alias>
-            <ordinal>0</ordinal>
-            <local-type>integer</local-type>
-            <aggregation>Sum</aggregation>
-            <contains-null>true</contains-null>
-            <object-id>[telecom_zipcode_population.csv_E237B3E110744759B0169CEAC502BCB2]</object-id>
-          </metadata-record>
-          <metadata-record class='column'>
-            <remote-name>Population</remote-name>
-            <remote-type>20</remote-type>
-            <local-name>[Population]</local-name>
-            <parent-name>[telecom_zipcode_population.csv]</parent-name>
-            <remote-alias>Population</remote-alias>
-            <ordinal>1</ordinal>
-            <local-type>integer</local-type>
-            <aggregation>Sum</aggregation>
-            <contains-null>true</contains-null>
-            <object-id>[telecom_zipcode_population.csv_E237B3E110744759B0169CEAC502BCB2]</object-id>
-          </metadata-record>
-        </metadata-records>
-      </connection>
-      <aliases enabled='yes' />
-      <column aggregation='Sum' datatype='integer' default-format='*00000' name='[Zip Code]' role='dimension' semantic-role='[ZipCode].[Name]' type='ordinal' />
-      <column caption='telecom_zipcode_population.csv' datatype='table' name='[__tableau_internal_object_id__].[telecom_zipcode_population.csv_E237B3E110744759B0169CEAC502BCB2]' role='measure' type='quantitative' />
-      <extract count='-1' enabled='true' object-id='' units='records' user-specific='false'>
-        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='/var/folders/5b/tygzvd555dj77cf0w8y1c27w0000gn/T/tableau-temp/#TableauTemp_0jrxg2j1106f741akscjp17g82h9.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='12/16/2026 03:11:54 AM' username='tableau_internal_user'>
-          <relation name='Extract' table='[Extract].[Extract]' type='table' />
-          <metadata-records>
-            <metadata-record class='column'>
-              <remote-name>Zip Code</remote-name>
-              <remote-type>20</remote-type>
-              <local-name>[Zip Code]</local-name>
-              <parent-name>[Extract]</parent-name>
-              <remote-alias>Zip Code</remote-alias>
-              <ordinal>0</ordinal>
-              <family>telecom_zipcode_population.csv</family>
-              <local-type>integer</local-type>
-              <aggregation>Sum</aggregation>
-              <approx-count>1671</approx-count>
-              <contains-null>true</contains-null>
-              <object-id>[telecom_zipcode_population.csv_E237B3E110744759B0169CEAC502BCB2]</object-id>
-            </metadata-record>
-            <metadata-record class='column'>
-              <remote-name>Population</remote-name>
-              <remote-type>20</remote-type>
-              <local-name>[Population]</local-name>
-              <parent-name>[Extract]</parent-name>
-              <remote-alias>Population</remote-alias>
-              <ordinal>1</ordinal>
-              <family>telecom_zipcode_population.csv</family>
-              <local-type>integer</local-type>
-              <aggregation>Sum</aggregation>
-              <approx-count>1385</approx-count>
-              <contains-null>true</contains-null>
-              <object-id>[telecom_zipcode_population.csv_E237B3E110744759B0169CEAC502BCB2]</object-id>
-            </metadata-record>
-          </metadata-records>
-        </connection>
-      </extract>
-      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
-      <semantic-values>
-        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
-      </semantic-values>
-      <object-graph>
-        <objects>
-          <object caption='telecom_zipcode_population.csv' id='telecom_zipcode_population.csv_E237B3E110744759B0169CEAC502BCB2'>
-            <properties context=''>
-              <relation connection='textscan.1vrusr603q9vlq1emsl290mvrr6s' name='telecom_zipcode_population.csv' table='[telecom_zipcode_population#csv]' type='table'>
-                <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
-                  <column datatype='integer' name='Zip Code' ordinal='0' />
-                  <column datatype='integer' name='Population' ordinal='1' />
-                </columns>
-              </relation>
-            </properties>
-            <properties context='extract'>
-              <relation name='Extract' table='[Extract].[Extract]' type='table' />
-            </properties>
-          </object>
-        </objects>
-      </object-graph>
-    </datasource>
     <datasource caption='telecom_data_dictionary' inline='true' name='federated.0cy57qm0i2n51p1a7ph251pd7r8j' version='18.1'>
       <connection class='federated'>
         <named-connections>
           <named-connection caption='telecom_data_dictionary' name='textscan.0pzm9u4153xwj016s9g3r01z9d0q'>
-            <connection class='textscan' directory='/Users/jesus/Documents/CECS 450/repos/tableau-portfolio/Final Project/data' filename='telecom_data_dictionary.csv' password='' server='' />
+            <connection class='textscan' directory='/Users/jesus/Documents/CECS 450/repos/tableau-portfolio/Final Project/data' filename='telecom_data_dictionary.csv' password='' server='' workgroup-auth-mode='as-is' />
           </named-connection>
         </named-connections>
         <relation connection='textscan.0pzm9u4153xwj016s9g3r01z9d0q' name='telecom_data_dictionary.csv' table='[telecom_data_dictionary#csv]' type='table'>
@@ -295,7 +180,7 @@
       <connection class='federated'>
         <named-connections>
           <named-connection caption='telecom_customer_churn' name='textscan.1avm78u1a9scd01evha6107w1sv2'>
-            <connection class='textscan' directory='/Users/jesus/Documents/CECS 450/repos/tableau-portfolio/Final Project/data' filename='telecom_customer_churn.csv' password='' server='' />
+            <connection class='textscan' directory='/Users/jesus/Documents/CECS 450/repos/tableau-portfolio/Final Project/data' filename='telecom_customer_churn.csv' password='' server='' workgroup-auth-mode='as-is' />
           </named-connection>
         </named-connections>
         <relation type='collection'>
@@ -1011,6 +896,12 @@
       <column caption='Overall Churn Rate' datatype='real' default-format='p0.00%' name='[Calculation_1476447098359817]' role='measure' type='quantitative'>
         <calculation class='tableau' formula='{ FIXED :&#10;    SUM([Calculation_1476447086239744]) / COUNTD([Customer ID])&#10;}' />
       </column>
+      <column caption='Internet Type (Clean)' datatype='string' name='[Calculation_1476447100100618]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='IF [Internet Service] = &quot;No&quot; THEN &quot;No Internet&quot;&#10;ELSE [Internet Type]&#10;END' />
+      </column>
+      <column caption='Dependents Group' datatype='string' name='[Calculation_1476447100186635]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='IF [Number of Dependents] = 0 THEN &quot;No dependents&quot;&#10;ELSE &quot;1 or more dependents&quot;&#10;END' />
+      </column>
       <column datatype='string' name='[City]' role='dimension' semantic-role='[City].[Name]' type='nominal' />
       <column aggregation='Avg' datatype='real' name='[Latitude]' role='measure' semantic-role='[Geographical].[Latitude]' type='quantitative' />
       <column aggregation='Avg' datatype='real' name='[Longitude]' role='measure' semantic-role='[Geographical].[Longitude]' type='quantitative' />
@@ -1021,6 +912,8 @@
       <column datatype='string' default-format='*00000' name='[Zip Code]' role='dimension' semantic-role='[ZipCode].[Name]' type='nominal' />
       <column caption='telecom_customer_churn.csv' datatype='table' name='[__tableau_internal_object_id__].[telecom_customer_churn.csv_CB46476D363E4EC2A10C72ACA0CBF9F1]' role='measure' type='quantitative' />
       <column caption='telecom_zipcode_population.csv' datatype='table' name='[__tableau_internal_object_id__].[telecom_zipcode_population.csv_468A07C72B5742ADAE639246124A648B]' role='measure' type='quantitative' />
+      <column-instance column='[Calculation_1476447092809731]' derivation='None' name='[none:Calculation_1476447092809731:nk]' pivot='key' type='nominal' />
+      <column-instance column='[Calculation_1476447093374980]' derivation='None' name='[none:Calculation_1476447093374980:nk]' pivot='key' type='nominal' />
       <extract count='-1' enabled='true' object-id='' units='records' user-specific='false'>
         <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='/var/folders/5b/tygzvd555dj77cf0w8y1c27w0000gn/T/tableau-temp/#TableauTemp_0vfwdlt16ej0pu1c4y7ka0da4m6v.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='12/16/2026 03:28:59 AM' username='tableau_internal_user'>
           <relation type='collection'>
@@ -1083,7 +976,6 @@
               <approx-count>7043</approx-count>
               <contains-null>true</contains-null>
               <collation flag='0' name='LEN_RUS' />
-              <object-id>[telecom_customer_churn.csv_CB46476D363E4EC2A10C72ACA0CBF9F1]</object-id>
             </metadata-record>
             <metadata-record class='column'>
               <remote-name>Gender</remote-name>
@@ -1098,7 +990,6 @@
               <approx-count>2</approx-count>
               <contains-null>true</contains-null>
               <collation flag='0' name='LEN_RUS' />
-              <object-id>[telecom_customer_churn.csv_CB46476D363E4EC2A10C72ACA0CBF9F1]</object-id>
             </metadata-record>
             <metadata-record class='column'>
               <remote-name>Age</remote-name>
@@ -1112,7 +1003,6 @@
               <aggregation>Sum</aggregation>
               <approx-count>62</approx-count>
               <contains-null>true</contains-null>
-              <object-id>[telecom_customer_churn.csv_CB46476D363E4EC2A10C72ACA0CBF9F1]</object-id>
             </metadata-record>
             <metadata-record class='column'>
               <remote-name>Married</remote-name>
@@ -1127,7 +1017,6 @@
               <approx-count>2</approx-count>
               <contains-null>true</contains-null>
               <collation flag='0' name='LEN_RUS' />
-              <object-id>[telecom_customer_churn.csv_CB46476D363E4EC2A10C72ACA0CBF9F1]</object-id>
             </metadata-record>
             <metadata-record class='column'>
               <remote-name>Number of Dependents</remote-name>
@@ -1141,7 +1030,6 @@
               <aggregation>Sum</aggregation>
               <approx-count>8</approx-count>
               <contains-null>true</contains-null>
-              <object-id>[telecom_customer_churn.csv_CB46476D363E4EC2A10C72ACA0CBF9F1]</object-id>
             </metadata-record>
             <metadata-record class='column'>
               <remote-name>City</remote-name>
@@ -1156,7 +1044,6 @@
               <approx-count>1262</approx-count>
               <contains-null>true</contains-null>
               <collation flag='0' name='LEN_RUS' />
-              <object-id>[telecom_customer_churn.csv_CB46476D363E4EC2A10C72ACA0CBF9F1]</object-id>
             </metadata-record>
             <metadata-record class='column'>
               <remote-name>Zip Code</remote-name>
@@ -1171,7 +1058,6 @@
               <approx-count>1833</approx-count>
               <contains-null>true</contains-null>
               <collation flag='0' name='LEN_RUS' />
-              <object-id>[telecom_customer_churn.csv_CB46476D363E4EC2A10C72ACA0CBF9F1]</object-id>
             </metadata-record>
             <metadata-record class='column'>
               <remote-name>Latitude</remote-name>
@@ -1185,7 +1071,6 @@
               <aggregation>Sum</aggregation>
               <approx-count>1833</approx-count>
               <contains-null>true</contains-null>
-              <object-id>[telecom_customer_churn.csv_CB46476D363E4EC2A10C72ACA0CBF9F1]</object-id>
             </metadata-record>
             <metadata-record class='column'>
               <remote-name>Longitude</remote-name>
@@ -1199,7 +1084,6 @@
               <aggregation>Sum</aggregation>
               <approx-count>1833</approx-count>
               <contains-null>true</contains-null>
-              <object-id>[telecom_customer_churn.csv_CB46476D363E4EC2A10C72ACA0CBF9F1]</object-id>
             </metadata-record>
             <metadata-record class='column'>
               <remote-name>Number of Referrals</remote-name>
@@ -1213,7 +1097,6 @@
               <aggregation>Sum</aggregation>
               <approx-count>11</approx-count>
               <contains-null>true</contains-null>
-              <object-id>[telecom_customer_churn.csv_CB46476D363E4EC2A10C72ACA0CBF9F1]</object-id>
             </metadata-record>
             <metadata-record class='column'>
               <remote-name>Tenure in Months</remote-name>
@@ -1227,7 +1110,6 @@
               <aggregation>Sum</aggregation>
               <approx-count>72</approx-count>
               <contains-null>true</contains-null>
-              <object-id>[telecom_customer_churn.csv_CB46476D363E4EC2A10C72ACA0CBF9F1]</object-id>
             </metadata-record>
             <metadata-record class='column'>
               <remote-name>Offer</remote-name>
@@ -1242,7 +1124,6 @@
               <approx-count>6</approx-count>
               <contains-null>true</contains-null>
               <collation flag='0' name='LEN_RUS' />
-              <object-id>[telecom_customer_churn.csv_CB46476D363E4EC2A10C72ACA0CBF9F1]</object-id>
             </metadata-record>
             <metadata-record class='column'>
               <remote-name>Phone Service</remote-name>
@@ -1257,7 +1138,6 @@
               <approx-count>2</approx-count>
               <contains-null>true</contains-null>
               <collation flag='0' name='LEN_RUS' />
-              <object-id>[telecom_customer_churn.csv_CB46476D363E4EC2A10C72ACA0CBF9F1]</object-id>
             </metadata-record>
             <metadata-record class='column'>
               <remote-name>Avg Monthly Long Distance Charges</remote-name>
@@ -1271,7 +1151,6 @@
               <aggregation>Sum</aggregation>
               <approx-count>2439</approx-count>
               <contains-null>true</contains-null>
-              <object-id>[telecom_customer_churn.csv_CB46476D363E4EC2A10C72ACA0CBF9F1]</object-id>
             </metadata-record>
             <metadata-record class='column'>
               <remote-name>Multiple Lines</remote-name>
@@ -1286,7 +1165,6 @@
               <approx-count>3</approx-count>
               <contains-null>true</contains-null>
               <collation flag='0' name='LEN_RUS' />
-              <object-id>[telecom_customer_churn.csv_CB46476D363E4EC2A10C72ACA0CBF9F1]</object-id>
             </metadata-record>
             <metadata-record class='column'>
               <remote-name>Internet Service</remote-name>
@@ -1301,7 +1179,6 @@
               <approx-count>2</approx-count>
               <contains-null>true</contains-null>
               <collation flag='0' name='LEN_RUS' />
-              <object-id>[telecom_customer_churn.csv_CB46476D363E4EC2A10C72ACA0CBF9F1]</object-id>
             </metadata-record>
             <metadata-record class='column'>
               <remote-name>Internet Type</remote-name>
@@ -1316,7 +1193,6 @@
               <approx-count>4</approx-count>
               <contains-null>true</contains-null>
               <collation flag='0' name='LEN_RUS' />
-              <object-id>[telecom_customer_churn.csv_CB46476D363E4EC2A10C72ACA0CBF9F1]</object-id>
             </metadata-record>
             <metadata-record class='column'>
               <remote-name>Avg Monthly GB Download</remote-name>
@@ -1330,7 +1206,6 @@
               <aggregation>Sum</aggregation>
               <approx-count>50</approx-count>
               <contains-null>true</contains-null>
-              <object-id>[telecom_customer_churn.csv_CB46476D363E4EC2A10C72ACA0CBF9F1]</object-id>
             </metadata-record>
             <metadata-record class='column'>
               <remote-name>Online Security</remote-name>
@@ -1345,7 +1220,6 @@
               <approx-count>3</approx-count>
               <contains-null>true</contains-null>
               <collation flag='0' name='LEN_RUS' />
-              <object-id>[telecom_customer_churn.csv_CB46476D363E4EC2A10C72ACA0CBF9F1]</object-id>
             </metadata-record>
             <metadata-record class='column'>
               <remote-name>Online Backup</remote-name>
@@ -1360,7 +1234,6 @@
               <approx-count>3</approx-count>
               <contains-null>true</contains-null>
               <collation flag='0' name='LEN_RUS' />
-              <object-id>[telecom_customer_churn.csv_CB46476D363E4EC2A10C72ACA0CBF9F1]</object-id>
             </metadata-record>
             <metadata-record class='column'>
               <remote-name>Device Protection Plan</remote-name>
@@ -1375,7 +1248,6 @@
               <approx-count>3</approx-count>
               <contains-null>true</contains-null>
               <collation flag='0' name='LEN_RUS' />
-              <object-id>[telecom_customer_churn.csv_CB46476D363E4EC2A10C72ACA0CBF9F1]</object-id>
             </metadata-record>
             <metadata-record class='column'>
               <remote-name>Premium Tech Support</remote-name>
@@ -1390,7 +1262,6 @@
               <approx-count>3</approx-count>
               <contains-null>true</contains-null>
               <collation flag='0' name='LEN_RUS' />
-              <object-id>[telecom_customer_churn.csv_CB46476D363E4EC2A10C72ACA0CBF9F1]</object-id>
             </metadata-record>
             <metadata-record class='column'>
               <remote-name>Streaming TV</remote-name>
@@ -1405,7 +1276,6 @@
               <approx-count>3</approx-count>
               <contains-null>true</contains-null>
               <collation flag='0' name='LEN_RUS' />
-              <object-id>[telecom_customer_churn.csv_CB46476D363E4EC2A10C72ACA0CBF9F1]</object-id>
             </metadata-record>
             <metadata-record class='column'>
               <remote-name>Streaming Movies</remote-name>
@@ -1420,7 +1290,6 @@
               <approx-count>3</approx-count>
               <contains-null>true</contains-null>
               <collation flag='0' name='LEN_RUS' />
-              <object-id>[telecom_customer_churn.csv_CB46476D363E4EC2A10C72ACA0CBF9F1]</object-id>
             </metadata-record>
             <metadata-record class='column'>
               <remote-name>Streaming Music</remote-name>
@@ -1435,7 +1304,6 @@
               <approx-count>3</approx-count>
               <contains-null>true</contains-null>
               <collation flag='0' name='LEN_RUS' />
-              <object-id>[telecom_customer_churn.csv_CB46476D363E4EC2A10C72ACA0CBF9F1]</object-id>
             </metadata-record>
             <metadata-record class='column'>
               <remote-name>Unlimited Data</remote-name>
@@ -1450,7 +1318,6 @@
               <approx-count>3</approx-count>
               <contains-null>true</contains-null>
               <collation flag='0' name='LEN_RUS' />
-              <object-id>[telecom_customer_churn.csv_CB46476D363E4EC2A10C72ACA0CBF9F1]</object-id>
             </metadata-record>
             <metadata-record class='column'>
               <remote-name>Contract</remote-name>
@@ -1465,7 +1332,6 @@
               <approx-count>3</approx-count>
               <contains-null>true</contains-null>
               <collation flag='0' name='LEN_RUS' />
-              <object-id>[telecom_customer_churn.csv_CB46476D363E4EC2A10C72ACA0CBF9F1]</object-id>
             </metadata-record>
             <metadata-record class='column'>
               <remote-name>Paperless Billing</remote-name>
@@ -1480,7 +1346,6 @@
               <approx-count>2</approx-count>
               <contains-null>true</contains-null>
               <collation flag='0' name='LEN_RUS' />
-              <object-id>[telecom_customer_churn.csv_CB46476D363E4EC2A10C72ACA0CBF9F1]</object-id>
             </metadata-record>
             <metadata-record class='column'>
               <remote-name>Payment Method</remote-name>
@@ -1495,7 +1360,6 @@
               <approx-count>3</approx-count>
               <contains-null>true</contains-null>
               <collation flag='0' name='LEN_RUS' />
-              <object-id>[telecom_customer_churn.csv_CB46476D363E4EC2A10C72ACA0CBF9F1]</object-id>
             </metadata-record>
             <metadata-record class='column'>
               <remote-name>Monthly Charge</remote-name>
@@ -1509,7 +1373,6 @@
               <aggregation>Sum</aggregation>
               <approx-count>1252</approx-count>
               <contains-null>true</contains-null>
-              <object-id>[telecom_customer_churn.csv_CB46476D363E4EC2A10C72ACA0CBF9F1]</object-id>
             </metadata-record>
             <metadata-record class='column'>
               <remote-name>Total Charges</remote-name>
@@ -1523,7 +1386,6 @@
               <aggregation>Sum</aggregation>
               <approx-count>4477</approx-count>
               <contains-null>true</contains-null>
-              <object-id>[telecom_customer_churn.csv_CB46476D363E4EC2A10C72ACA0CBF9F1]</object-id>
             </metadata-record>
             <metadata-record class='column'>
               <remote-name>Total Refunds</remote-name>
@@ -1537,7 +1399,6 @@
               <aggregation>Sum</aggregation>
               <approx-count>846</approx-count>
               <contains-null>true</contains-null>
-              <object-id>[telecom_customer_churn.csv_CB46476D363E4EC2A10C72ACA0CBF9F1]</object-id>
             </metadata-record>
             <metadata-record class='column'>
               <remote-name>Total Extra Data Charges</remote-name>
@@ -1551,7 +1412,6 @@
               <aggregation>Sum</aggregation>
               <approx-count>20</approx-count>
               <contains-null>true</contains-null>
-              <object-id>[telecom_customer_churn.csv_CB46476D363E4EC2A10C72ACA0CBF9F1]</object-id>
             </metadata-record>
             <metadata-record class='column'>
               <remote-name>Total Long Distance Charges</remote-name>
@@ -1565,7 +1425,6 @@
               <aggregation>Sum</aggregation>
               <approx-count>6141</approx-count>
               <contains-null>true</contains-null>
-              <object-id>[telecom_customer_churn.csv_CB46476D363E4EC2A10C72ACA0CBF9F1]</object-id>
             </metadata-record>
             <metadata-record class='column'>
               <remote-name>Total Revenue</remote-name>
@@ -1579,7 +1438,6 @@
               <aggregation>Sum</aggregation>
               <approx-count>6274</approx-count>
               <contains-null>true</contains-null>
-              <object-id>[telecom_customer_churn.csv_CB46476D363E4EC2A10C72ACA0CBF9F1]</object-id>
             </metadata-record>
             <metadata-record class='column'>
               <remote-name>Customer Status</remote-name>
@@ -1594,7 +1452,6 @@
               <approx-count>3</approx-count>
               <contains-null>true</contains-null>
               <collation flag='0' name='LEN_RUS' />
-              <object-id>[telecom_customer_churn.csv_CB46476D363E4EC2A10C72ACA0CBF9F1]</object-id>
             </metadata-record>
             <metadata-record class='column'>
               <remote-name>Churn Category</remote-name>
@@ -1609,7 +1466,6 @@
               <approx-count>6</approx-count>
               <contains-null>true</contains-null>
               <collation flag='0' name='LEN_RUS' />
-              <object-id>[telecom_customer_churn.csv_CB46476D363E4EC2A10C72ACA0CBF9F1]</object-id>
             </metadata-record>
             <metadata-record class='column'>
               <remote-name>Churn Reason</remote-name>
@@ -1624,7 +1480,6 @@
               <approx-count>20</approx-count>
               <contains-null>true</contains-null>
               <collation flag='0' name='LEN_RUS' />
-              <object-id>[telecom_customer_churn.csv_CB46476D363E4EC2A10C72ACA0CBF9F1]</object-id>
             </metadata-record>
             <metadata-record class='column'>
               <remote-name>Zip Code</remote-name>
@@ -1639,7 +1494,6 @@
               <approx-count>1671</approx-count>
               <contains-null>true</contains-null>
               <collation flag='0' name='LEN_RUS' />
-              <object-id>[telecom_zipcode_population.csv_468A07C72B5742ADAE639246124A648B]</object-id>
             </metadata-record>
             <metadata-record class='column'>
               <remote-name>Population</remote-name>
@@ -1653,7 +1507,6 @@
               <aggregation>Sum</aggregation>
               <approx-count>1385</approx-count>
               <contains-null>true</contains-null>
-              <object-id>[telecom_zipcode_population.csv_468A07C72B5742ADAE639246124A648B]</object-id>
             </metadata-record>
           </metadata-records>
         </connection>
@@ -1662,6 +1515,25 @@
       <semantic-values>
         <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
       </semantic-values>
+      <default-sorts>
+        <manual-sort column='[none:Calculation_1476447092809731:nk]' direction='ASC'>
+          <dictionary>
+            <bucket>&quot;Under 30&quot;</bucket>
+            <bucket>&quot;30-44&quot;</bucket>
+            <bucket>&quot;45-59&quot;</bucket>
+            <bucket>&quot;60+&quot;</bucket>
+          </dictionary>
+        </manual-sort>
+        <manual-sort column='[none:Calculation_1476447093374980:nk]' direction='ASC'>
+          <dictionary>
+            <bucket>&quot;1-3 months&quot;</bucket>
+            <bucket>&quot;4-12 months&quot;</bucket>
+            <bucket>&quot;13-24 months&quot;</bucket>
+            <bucket>&quot;25-48 months&quot;</bucket>
+            <bucket>&quot;49-72 months&quot;</bucket>
+          </dictionary>
+        </manual-sort>
+      </default-sorts>
       <object-graph>
         <objects>
           <object caption='telecom_customer_churn.csv' id='telecom_customer_churn.csv_CB46476D363E4EC2A10C72ACA0CBF9F1'>
@@ -1739,6 +1611,122 @@
         </relationships>
       </object-graph>
     </datasource>
+    <datasource caption='telecom_zipcode_population' inline='true' name='federated.1vkdczy03jitfr0zzv4eh1423lyn' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='telecom_zipcode_population' name='textscan.1vrusr603q9vlq1emsl290mvrr6s'>
+            <connection class='textscan' directory='/Users/jesus/Documents/CECS 450/repos/tableau-portfolio/Final Project/data' filename='telecom_zipcode_population.csv' password='' server='' workgroup-auth-mode='as-is' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.1vrusr603q9vlq1emsl290mvrr6s' name='telecom_zipcode_population.csv' table='[telecom_zipcode_population#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='integer' name='Zip Code' ordinal='0' />
+            <column datatype='integer' name='Population' ordinal='1' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[telecom_zipcode_population.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Zip Code</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Zip Code]</local-name>
+            <parent-name>[telecom_zipcode_population.csv]</parent-name>
+            <remote-alias>Zip Code</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[telecom_zipcode_population.csv_E237B3E110744759B0169CEAC502BCB2]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Population</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Population]</local-name>
+            <parent-name>[telecom_zipcode_population.csv]</parent-name>
+            <remote-alias>Population</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[telecom_zipcode_population.csv_E237B3E110744759B0169CEAC502BCB2]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column aggregation='Sum' datatype='integer' default-format='*00000' name='[Zip Code]' role='dimension' semantic-role='[ZipCode].[Name]' type='ordinal' />
+      <column caption='telecom_zipcode_population.csv' datatype='table' name='[__tableau_internal_object_id__].[telecom_zipcode_population.csv_E237B3E110744759B0169CEAC502BCB2]' role='measure' type='quantitative' />
+      <extract count='-1' enabled='true' object-id='' units='records' user-specific='false'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='/var/folders/5b/tygzvd555dj77cf0w8y1c27w0000gn/T/tableau-temp/#TableauTemp_0jrxg2j1106f741akscjp17g82h9.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='12/16/2026 03:11:54 AM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>Zip Code</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Zip Code]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Zip Code</remote-alias>
+              <ordinal>0</ordinal>
+              <family>telecom_zipcode_population.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1671</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[telecom_zipcode_population.csv_E237B3E110744759B0169CEAC502BCB2]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Population</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Population]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Population</remote-alias>
+              <ordinal>1</ordinal>
+              <family>telecom_zipcode_population.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1385</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[telecom_zipcode_population.csv_E237B3E110744759B0169CEAC502BCB2]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='telecom_zipcode_population.csv' id='telecom_zipcode_population.csv_E237B3E110744759B0169CEAC502BCB2'>
+            <properties context=''>
+              <relation connection='textscan.1vrusr603q9vlq1emsl290mvrr6s' name='telecom_zipcode_population.csv' table='[telecom_zipcode_population#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+                  <column datatype='integer' name='Zip Code' ordinal='0' />
+                  <column datatype='integer' name='Population' ordinal='1' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
   </datasources>
   <worksheets>
     <worksheet name='ZZ Group Validation'>
@@ -1748,18 +1736,19 @@
             <datasource caption='telecom_customer_churn' name='federated.0rgssjs1yn8d8z1gwqasp05xhyrz' />
           </datasources>
           <datasource-dependencies datasource='federated.0rgssjs1yn8d8z1gwqasp05xhyrz'>
-            <column datatype='integer' name='[Age]' role='measure' type='quantitative' />
-            <column caption='Age Group' datatype='string' name='[Calculation_1476447092809731]' role='dimension' type='nominal'>
-              <calculation class='tableau' formula='IF ISNULL([Age]) THEN &quot;Unknown&quot;&#10;ELSEIF [Age] &lt; 30 THEN &quot;Under 30&quot;&#10;ELSEIF [Age] &lt; 45 THEN &quot;30-44&quot;&#10;ELSEIF [Age] &lt; 60 THEN &quot;45-59&quot;&#10;ELSE &quot;60+&quot;&#10;END' />
+            <column caption='Internet Type (Clean)' datatype='string' name='[Calculation_1476447100100618]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='IF [Internet Service] = &quot;No&quot; THEN &quot;No Internet&quot;&#10;ELSE [Internet Type]&#10;END' />
             </column>
-            <column caption='Tenure Group' datatype='string' name='[Calculation_1476447093374980]' role='dimension' type='nominal'>
-              <calculation class='tableau' formula='IF ISNULL([Tenure in Months]) THEN &quot;Unknown&quot;&#10;ELSEIF [Tenure in Months] &lt;= 3 THEN &quot;1-3 months&quot;&#10;ELSEIF [Tenure in Months] &lt;= 12 THEN &quot;4-12 months&quot;&#10;ELSEIF [Tenure in Months] &lt;= 24 THEN &quot;13-24 months&quot;&#10;ELSEIF [Tenure in Months] &lt;= 48 THEN &quot;25-48 months&quot;&#10;ELSE &quot;49-72 months&quot;&#10;END' />
+            <column caption='Dependents Group' datatype='string' name='[Calculation_1476447100186635]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='IF [Number of Dependents] = 0 THEN &quot;No dependents&quot;&#10;ELSE &quot;1 or more dependents&quot;&#10;END' />
             </column>
             <column datatype='string' name='[Customer ID]' role='dimension' type='nominal' />
-            <column datatype='integer' default-format='n#,##0.00;-#,##0.00' name='[Tenure in Months]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Internet Service]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Internet Type]' role='dimension' type='nominal' />
+            <column datatype='integer' name='[Number of Dependents]' role='measure' type='quantitative' />
             <column-instance column='[Customer ID]' derivation='Count' name='[cnt:Customer ID:qk]' pivot='key' type='quantitative' />
-            <column-instance column='[Calculation_1476447092809731]' derivation='None' name='[none:Calculation_1476447092809731:nk]' pivot='key' type='nominal' />
-            <column-instance column='[Calculation_1476447093374980]' derivation='None' name='[none:Calculation_1476447093374980:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calculation_1476447100100618]' derivation='None' name='[none:Calculation_1476447100100618:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calculation_1476447100186635]' derivation='None' name='[none:Calculation_1476447100186635:nk]' pivot='key' type='nominal' />
           </datasource-dependencies>
           <aggregation value='true' />
         </view>
@@ -1781,8 +1770,8 @@
             </style>
           </pane>
         </panes>
-        <rows total='true'>[federated.0rgssjs1yn8d8z1gwqasp05xhyrz].[none:Calculation_1476447092809731:nk]</rows>
-        <cols total='true'>[federated.0rgssjs1yn8d8z1gwqasp05xhyrz].[none:Calculation_1476447093374980:nk]</cols>
+        <rows total='true'>[federated.0rgssjs1yn8d8z1gwqasp05xhyrz].[none:Calculation_1476447100100618:nk]</rows>
+        <cols total='true'>[federated.0rgssjs1yn8d8z1gwqasp05xhyrz].[none:Calculation_1476447100186635:nk]</cols>
       </table>
       <simple-id uuid='{1B22BA29-36B2-4577-BAEF-4A6A102344CC}' />
     </worksheet>
@@ -3600,6 +3589,8 @@
           <color-one-way>
             <field>[federated.0rgssjs1yn8d8z1gwqasp05xhyrz].[none:Calculation_1476447092809731:nk]</field>
             <field>[federated.0rgssjs1yn8d8z1gwqasp05xhyrz].[none:Calculation_1476447093374980:nk]</field>
+            <field>[federated.0rgssjs1yn8d8z1gwqasp05xhyrz].[none:Calculation_1476447100100618:nk]</field>
+            <field>[federated.0rgssjs1yn8d8z1gwqasp05xhyrz].[none:Calculation_1476447100186635:nk]</field>
           </color-one-way>
         </highlight>
       </viewpoint>
@@ -3609,206 +3600,272 @@
   <thumbnails>
     <thumbnail height='328' name='ZZ Group Validation' width='384'>
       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
-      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
+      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
+      tBYeAAAAAElFTkSuQmCC
     </thumbnail>
     <thumbnail height='384' name='ZZ Validation' width='384'>
       iVBORw0KGgoAAAANSUhEUgAAAYAAAAGACAYAAACkx7W/AAAACXBIWXMAAA7DAAAOwwHHb6hk

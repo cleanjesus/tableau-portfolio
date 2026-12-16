@@ -6,7 +6,7 @@ Read this file at the start of a work session. Update it before you stop. Do not
 **Course:** CECS 450 Data Visualization, Fall 2026  
 **Due:** Wednesday, December 16, 2026, 7:00 PM  
 **Project folder:** `repos/tableau-portfolio/Final Project` inside the CECS 450 workspace  
-**Current phase:** Milestone 2 in progress. Age and tenure checks passed. Revenue per Customer verified. Population measures verified. San Diego benchmark passed. Next, internet and dependent groups.  
+**Current phase:** Milestone 3. Build the first executive KPI worksheet.
 **Last updated:** December 15, 2026
 
 ## Milestones
@@ -16,8 +16,8 @@ These track our work in PROJECT_PLAN.md §8. VALIDATION.md tracks individual ass
 | # | Work | Plan | Status |
 | --- | --- | --- | --- |
 | 1 | Connect data and validate totals | §8A, §10 | Passed baseline and city checks |
-| 2 | Clean fields and verify calculations | §8B, §4 | In progress |
-| 3 | Build KPI and chart worksheets | §8C, §6 | Pending |
+| 2 | Clean fields and verify calculations | §8B, §4 | Complete for core fields |
+| 3 | Build KPI and chart worksheets | §8C, §6 | In progress |
 | 4 | Assemble four dashboards and test interactions | §8D, §§5–7 | Pending |
 | 5 | Verify findings and recommendations | §8E | Pending |
 | 6 | Write the one-page summary | §8F | Pending |
@@ -38,6 +38,10 @@ These track our work in PROJECT_PLAN.md §8. VALIDATION.md tracks individual ass
 The five Canvas screenshots were not available locally. The transcription and the Word document were both read.
 
 ## Completed
+
+- Dec 15, 8:20 PM. ZZ Validation confirms $3,684,459.82 in historical churned revenue and 32.39 months average tenure. Jesus confirmed manual age and tenure sorting. Use that order instead of extra sort fields.
+
+- Dec 15, 8:11 PM. All eight Internet Type (Clean) × Dependents Group cells match. 1,627 with dependents, 5,416 without, 7,043 total. Book1.twb exists locally.
 
 - Dec 15, 8:05 PM. All 15 ZZ Validation measures match for San Diego, including 64.91% local churn, 26.54% fixed company rate, $385,446.39 historical churned revenue and 25.04 months average tenure.
 
@@ -70,7 +74,7 @@ The approved plan now uses a late table-calculation filter for reasons, 0–100%
 
 ## Not started
 
-- Remaining calculations after Churn Flag and Churn Rate
+- Chart-specific calculations including Reason Share and Show Top 10 Reasons, to create with their worksheets
 - Dashboard worksheets and all four dashboards
 - Filters, parameter, actions, tooltips, navigation, formatting
 - Packaged workbook `Santiago_Jesus_CECS450_FinalProject.twbx`
@@ -105,7 +109,7 @@ The approved plan now uses a late table-calculation filter for reasons, 0–100%
 
 ## Immediate next step
 
-Step 2.6. Remove City, check $3,684,459.82 and 32.39 months, then cross-tab Internet Type (Clean) and Dependents Group on ZZ Group Validation.
+Step 3.1. Verify KPI Customers has one centered COUNTD(Customer ID) mark of 7,043 before duplicating the template.
 
 ## Handoff
 
