@@ -6,7 +6,7 @@ Read this file at the start of a work session. Update it before you stop. Do not
 **Course:** CECS 450 Data Visualization, Fall 2026  
 **Due:** Wednesday, December 16, 2026, 7:00 PM  
 **Project folder:** `repos/tableau-portfolio/Final Project` inside the CECS 450 workspace  
-**Current phase:** Milestone 3. Seven executive KPI worksheets verified. D1 Status Mix visually verified. Contract rates and benchmark verified. All ten D1 worksheets seen. Heatmap and D2 Churn Category saved. D2 Top Reasons lollipop saved and verified. All five D2 rate sheets saved. D2 axes and Age wording verified. Starting D3 Customer Map.
+**Current phase:** Milestone 3. Seven executive KPI worksheets verified. D1 Status Mix visually verified. Contract rates and benchmark verified. All ten D1 worksheets seen. Heatmap and D2 Churn Category saved. D2 Top Reasons lollipop saved and verified. All five D2 rate sheets saved. D2 axes and Age wording verified. D3 map saved. Next, Top N Cities and revenue bars.
 **Last updated:** December 15, 2026
 
 ## Milestones
@@ -38,6 +38,8 @@ These track our work in PROJECT_PLAN.md §8. VALIDATION.md tracks individual ass
 The five Canvas screenshots were not available locally. The transcription and the Word document were both read.
 
 ## Completed
+
+- Dec 15 11:26 PM. D3 map saved. All 1,626 customer ZIPs selected, 40% washout and custom tooltip verified. San Diego previously matched. Null indicator after save not visually checked.
 
 - Dec 15 11:06 PM saved workbook confirms five D2 fixed 0–100% axes, corrected Age title and tooltip.
 
@@ -129,7 +131,7 @@ The approved plan now uses a late table-calculation filter for reasons, 0–100%
 
 ## Immediate next step
 
-Step 3.10. D3 Customer Map. AVG of supplied coordinates, City on Detail, distinct customers on Size and churn rate on Color. Check 1,106 marks and LA and San Diego tooltips.
+Step 3.11. Build Top N Cities and D3 Revenue by City. Rank by distinct customers, sort displayed bars by revenue. Test 5 and 10 before duplicating for churn.
 
 ## Handoff
 
