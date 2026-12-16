@@ -6,8 +6,8 @@ Read this file at the start of a work session. Update it before you stop. Do not
 **Course:** CECS 450 Data Visualization, Fall 2026  
 **Due:** Wednesday, December 16, 2026, 7:00 PM  
 **Project folder:** `repos/tableau-portfolio/Final Project` inside the CECS 450 workspace  
-**Current phase:** Milestone 3. Seven executive KPI worksheets verified. D1 Status Mix visually verified. Contract rates and benchmark verified. All ten D1 worksheets seen. Heatmap and D2 Churn Category saved. D2 Top Reasons lollipop saved and verified. All five D2 rate sheets saved. D2 axes and Age wording verified. D3 map saved. D3 Rev by City verified at N=10. D3 Churn by City verified at N=10. D3 scatter verified. D3 box plot verified. D3 Revenue by Contract verified. All seven D3 analytical sheets built. Next, four D3 KPIs.
-**Last updated:** December 15, 2026
+**Current phase:** Milestone 3 complete. Ready for Milestone 4, dashboard assembly and interaction tests.
+**Last updated:** December 16, 2026
 
 ## Milestones
 
@@ -17,7 +17,7 @@ These track our work in PROJECT_PLAN.md §8. VALIDATION.md tracks individual ass
 | --- | --- | --- | --- |
 | 1 | Connect data and validate totals | §8A, §10 | Passed baseline and city checks |
 | 2 | Clean fields and verify calculations | §8B, §4 | Complete for core fields |
-| 3 | Build KPI and chart worksheets | §8C, §6 | In progress |
+| 3 | Build KPI and chart worksheets | §8C, §6 | Complete, 37 presentation worksheets built |
 | 4 | Assemble four dashboards and test interactions | §8D, §§5–7 | Pending |
 | 5 | Verify findings and recommendations | §8E | Pending |
 | 6 | Write the one-page summary | §8F | Pending |
@@ -38,6 +38,26 @@ These track our work in PROJECT_PLAN.md §8. VALIDATION.md tracks individual ass
 The five Canvas screenshots were not available locally. The transcription and the Word document were both read.
 
 ## Completed
+
+- Dec 16 12:53 PM. Book1.twb contains all 37 planned presentation worksheets and two validation sheets. Revenue Components shows three positive charges and a refund deduction. Net $21,371,131.69.
+
+- Dec 16 12:41 PM. Status revenue bars match CSV. Churned $3,684,459.82 matches the KPI.
+
+- Dec 16 12:38 PM. D4 Revenue by Tenure has five groups in ascending order totaling $21,371,131.69. Security tooltip and premium service name corrected.
+
+- Dec 16 12:33 PM. D4 Churn by Paperless saved without filters. Both rates and the Yes tooltip agree with the CSV.
+
+- Dec 16 12:30 PM. D4 Tech Support shows 41.64% and 15.17%. Both service sheets use Internet Service = Yes and average tenure.
+
+- Dec 16 12:25 PM. D4 gender labels corrected. D4 security filter and rates match 5,517 internet customers.
+
+- Dec 16 12:55 AM. D4 Churn by Gender shows Female 26.92% and Male 26.16%. Saved tooltip uses the correct field. Both static labels still say Marital Status.
+
+- Dec 16 12:50 AM. D4 Churn by Marital rates match CSV. Unmarried 32.96%, married 19.66%, benchmark 26.54%.
+
+- Dec 16 12:45 AM. D4 Age Distribution saved with five-year discrete bins and distinct customer count. Screenshot shows 14 bars totaling 7,043.
+
+- Dec 16. Book1.twb contains independent D3 KPI Total Rev and D3 KPI Rev per Cust, KPI Churned Rev and KPI Customers per 10k. Saved fields and 1,626 selected customer ZIPs checked against CSV. Dashboard filter isolation still needs testing.
 
 - Dec 16 12:29 AM. D3 Churn By Dependents saved. Both rates match the CSV and the benchmark is 26.54%.
 
@@ -108,9 +128,8 @@ The approved plan now uses a late table-calculation filter for reasons, 0–100%
 
 ## Not started
 
-- Chart-specific calculations including Reason Share and Show Top 10 Reasons, to create with their worksheets
-- Remaining dashboard worksheets and all four dashboards
-- Filters, parameter, actions, tooltips, navigation, formatting
+- Assemble all four dashboards and check readability
+- Configure dashboard filter scope, actions and navigation. Test parameters and tooltips in context.
 - Packaged workbook `Santiago_Jesus_CECS450_FinalProject.twbx`
 - One-page written summary
 - Live demonstration
@@ -143,7 +162,7 @@ The approved plan now uses a late table-calculation filter for reasons, 0–100%
 
 ## Immediate next step
 
-Step 3.17. Create two independent D3 revenue KPI copies, historical churned revenue and customers per 10k. Verify customer ZIP coverage. Confirm both city sheets at N=5 and restore 10.
+Step 4.1. Assemble 01 Executive Summary. During D3 testing, confirm both city sheets at N=5 and restore 10.
 
 ## Handoff
 
