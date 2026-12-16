@@ -6,7 +6,7 @@ Read this file at the start of a work session. Update it before you stop. Do not
 **Course:** CECS 450 Data Visualization, Fall 2026  
 **Due:** Wednesday, December 16, 2026, 7:00 PM  
 **Project folder:** `repos/tableau-portfolio/Final Project` inside the CECS 450 workspace  
-**Current phase:** Milestone 2 in progress. Start by restoring the full customer baseline.  
+**Current phase:** Milestone 2 in progress. Age and tenure checks passed. Revenue per Customer verified. Population measures verified. San Diego benchmark passed. Next, internet and dependent groups.  
 **Last updated:** December 15, 2026
 
 ## Milestones
@@ -38,6 +38,14 @@ These track our work in PROJECT_PLAN.md §8. VALIDATION.md tracks individual ass
 The five Canvas screenshots were not available locally. The transcription and the Word document were both read.
 
 ## Completed
+
+- Dec 15, 8:05 PM. All 15 ZZ Validation measures match for San Diego, including 64.91% local churn, 26.54% fixed company rate, $385,446.39 historical churned revenue and 25.04 months average tenure.
+
+- Dec 15, 7:54 PM. ZZ Validation confirms 0.021% penetration and 2.1 customers per 10,000 residents across served ZIPs.
+
+- Dec 15, 7:46 PM. All 20 age × tenure cells match CSV counts. Screenshot shows CNT with unique customer IDs. Revenue per Customer field visible. Dec 15, 7:49 PM ZZ Validation confirmed $3,034.38.
+
+- Step 2.1, Dec 15 at 7:38 PM. ZZ Validation shows 7,043 customers, $21,371,131.69 revenue, $63.60 raw and $64.79 cleaned average, 6,923 valid monthly charges. City removed.
 
 - Dec 15 Los Angeles screenshot on ZZ Validation matched both counts of 293, 78 churned, 26.62%, 2,314,223 residents and $852,725.23. Currency formatting confirmed.
 
@@ -91,13 +99,13 @@ The approved plan now uses a late table-calculation filter for reasons, 0–100%
 
 ## Blockers
 
-- None technical. Restore the full view before checking calculated fields.
+- None identified.
 - Deadline is the day after this plan.
 - Screenshot pixels were not rechecked. If a screenshot contradicts the transcription, the screenshot wins.
 
 ## Immediate next step
 
-Remove only City from ZZ Validation. Verify 7,043 customers and $21,371,131.69 to cents. Add Valid Monthly Charge as AVG ($64.79) and COUNT (6,923). Keep all customer records. Wait for confirmation.
+Step 2.6. Remove City, check $3,684,459.82 and 32.39 months, then cross-tab Internet Type (Clean) and Dependents Group on ZZ Group Validation.
 
 ## Handoff
 
