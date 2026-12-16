@@ -6,7 +6,7 @@ Read this file at the start of a work session. Update it before you stop. Do not
 **Course:** CECS 450 Data Visualization, Fall 2026  
 **Due:** Wednesday, December 16, 2026, 7:00 PM  
 **Project folder:** `repos/tableau-portfolio/Final Project` inside the CECS 450 workspace  
-**Current phase:** Milestone 3. Seven executive KPI worksheets verified. Next, D1 Status Mix.
+**Current phase:** Milestone 3. Seven executive KPI worksheets verified. D1 Status Mix visually verified. Contract rates and benchmark verified. All ten D1 worksheets seen. Save heatmap and start D2 Churn Category.
 **Last updated:** December 15, 2026
 
 ## Milestones
@@ -38,6 +38,12 @@ These track our work in PROJECT_PLAN.md §8. VALIDATION.md tracks individual ass
 The five Canvas screenshots were not available locally. The transcription and the Word document were both read.
 
 ## Completed
+
+- Dec 15 9:54 PM screenshot verifies all 12 heatmap rates and the fiber month-to-month tooltip (1,107 of 1,882). Sheet absent in saved Book1.twb at review.
+
+- Dec 15 9:44 PM. Saved donut includes percent calculation. D1 Churn by Contract screenshot verifies 45.84%, 10.71%, 2.55% and 26.54% company reference line. Customized bar tooltip pending.
+
+- Dec 15 9:36 PM screenshot confirms D1 Status Mix, four marks, 7,043 center and correct counts and percentages. Saved Book1.twb contains the donut but not the latest percentage pills.
 
 - Dec 15, 8:43 PM Book1.twb. All seven KPI fields, aggregations and dynamic labels checked. Entire View, centered text, blue 10 pt labels and gray 22 pt numbers throughout. Dashboard fit and rendered values pending. Short sheet names KPI Total Rev and KPI Rev per Cust.
 
@@ -113,7 +119,7 @@ The approved plan now uses a late table-calculation filter for reasons, 0–100%
 
 ## Immediate next step
 
-Step 3.3. D1 Status Mix donut. Validate Stayed 4,720, Churned 1,869 and Joined 454.
+Save the heatmap to Book1.twb and check the contract tooltip. Step 3.6, D2 Churn Category. Filter only this sheet to Churned and calculate percent of 1,869 across categories. Dashboard assembly remains pending.
 
 ## Handoff
 
