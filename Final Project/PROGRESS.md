@@ -6,7 +6,7 @@ Read this file at the start of a work session. Update it before you stop. Do not
 **Course:** CECS 450 Data Visualization, Fall 2026  
 **Due:** Wednesday, December 16, 2026, 7:00 PM  
 **Project folder:** `repos/tableau-portfolio/Final Project` inside the CECS 450 workspace  
-**Current phase:** Milestone 3. Seven executive KPI worksheets verified. D1 Status Mix visually verified. Contract rates and benchmark verified. All ten D1 worksheets seen. Save heatmap and start D2 Churn Category.
+**Current phase:** Milestone 3. Seven executive KPI worksheets verified. D1 Status Mix visually verified. Contract rates and benchmark verified. All ten D1 worksheets seen. Heatmap and D2 Churn Category saved. D2 Top Reasons lollipop saved and verified. All five D2 rate sheets saved. Axis and Age wording fixes pending.
 **Last updated:** December 15, 2026
 
 ## Milestones
@@ -38,6 +38,14 @@ These track our work in PROJECT_PLAN.md §8. VALIDATION.md tracks individual ass
 The five Canvas screenshots were not available locally. The transcription and the Word document were both read.
 
 ## Completed
+
+- Dec 15 10:36 PM saved Book1.twb. All five D2 bars have correct dimensions, rate, MIN benchmark and no worksheet filters. Tick spacing 0.1, range automatic. Age still has copied contract title and tooltip.
+
+- Dec 15 10:25 PM. D2 Top Reasons has 20 marks, 10 reasons, 80.90% combined, and a customized tooltip. Check label fit in dashboard and test highlight later.
+
+- Dec 15 10:11 PM. D2 Top Reasons screenshot has 10 bars, 16.75% first and 80.90% combined. Sheet absent in saved copy at review.
+
+- Dec 15 10:04 PM. Saved heatmap and contract tooltip present. D2 Churn Category uses Churned only. All five displayed percentages and Attitude count 314 verified. Default tooltip remains.
 
 - Dec 15 9:54 PM screenshot verifies all 12 heatmap rates and the fiber month-to-month tooltip (1,107 of 1,882). Sheet absent in saved Book1.twb at review.
 
@@ -119,7 +127,7 @@ The approved plan now uses a late table-calculation filter for reasons, 0–100%
 
 ## Immediate next step
 
-Save the heatmap to Book1.twb and check the contract tooltip. Step 3.6, D2 Churn Category. Filter only this sheet to Churned and calculate percent of 1,869 across categories. Dashboard assembly remains pending.
+Step 3.9. Fix all five ranges at 0–1 in General, keep 0.1 ticks. Correct Age title and tooltip. Save and verify, then start D3.
 
 ## Handoff
 
