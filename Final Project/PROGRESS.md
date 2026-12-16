@@ -6,7 +6,7 @@ Read this file at the start of a work session. Update it before you stop. Do not
 **Course:** CECS 450 Data Visualization, Fall 2026  
 **Due:** Wednesday, December 16, 2026, 7:00 PM  
 **Project folder:** `repos/tableau-portfolio/Final Project` inside the CECS 450 workspace  
-**Current phase:** Milestone 3. Build the first executive KPI worksheet.
+**Current phase:** Milestone 3. Seven executive KPI worksheets verified. Next, D1 Status Mix.
 **Last updated:** December 15, 2026
 
 ## Milestones
@@ -38,6 +38,10 @@ These track our work in PROJECT_PLAN.md §8. VALIDATION.md tracks individual ass
 The five Canvas screenshots were not available locally. The transcription and the Word document were both read.
 
 ## Completed
+
+- Dec 15, 8:43 PM Book1.twb. All seven KPI fields, aggregations and dynamic labels checked. Entire View, centered text, blue 10 pt labels and gray 22 pt numbers throughout. Dashboard fit and rendered values pending. Short sheet names KPI Total Rev and KPI Rev per Cust.
+
+- Dec 15, 8:33 PM. KPI Customers screenshot shows one unfiltered CNTD(Customer ID) mark of 7,043. Fit is Standard. Sheet absent from saved Book1.twb at review.
 
 - Dec 15, 8:20 PM. ZZ Validation confirms $3,684,459.82 in historical churned revenue and 32.39 months average tenure. Jesus confirmed manual age and tenure sorting. Use that order instead of extra sort fields.
 
@@ -75,7 +79,7 @@ The approved plan now uses a late table-calculation filter for reasons, 0–100%
 ## Not started
 
 - Chart-specific calculations including Reason Share and Show Top 10 Reasons, to create with their worksheets
-- Dashboard worksheets and all four dashboards
+- Remaining dashboard worksheets and all four dashboards
 - Filters, parameter, actions, tooltips, navigation, formatting
 - Packaged workbook `Santiago_Jesus_CECS450_FinalProject.twbx`
 - One-page written summary
@@ -109,7 +113,7 @@ The approved plan now uses a late table-calculation filter for reasons, 0–100%
 
 ## Immediate next step
 
-Step 3.1. Verify KPI Customers has one centered COUNTD(Customer ID) mark of 7,043 before duplicating the template.
+Step 3.3. D1 Status Mix donut. Validate Stayed 4,720, Churned 1,869 and Joined 454.
 
 ## Handoff
 
