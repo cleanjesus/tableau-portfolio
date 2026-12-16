@@ -6,7 +6,7 @@ Read this file at the start of a work session. Update it before you stop. Do not
 **Course:** CECS 450 Data Visualization, Fall 2026  
 **Due:** Wednesday, December 16, 2026, 7:00 PM  
 **Project folder:** `repos/tableau-portfolio/Final Project` inside the CECS 450 workspace  
-**Current phase:** Milestone 3 complete. Ready for Milestone 4, dashboard assembly and interaction tests.
+**Current phase:** Milestone 4 started. D1 header and KPI row verified. Fixed 1,500 × 1,000 verified. KPI text fits. Three charts placed. Dec 16 1:22 PM. Legend sidebar removed. All three D1 charts readable at 400, 560 and 524 px.
 **Last updated:** December 16, 2026
 
 ## Milestones
@@ -18,7 +18,7 @@ These track our work in PROJECT_PLAN.md §8. VALIDATION.md tracks individual ass
 | 1 | Connect data and validate totals | §8A, §10 | Passed baseline and city checks |
 | 2 | Clean fields and verify calculations | §8B, §4 | Complete for core fields |
 | 3 | Build KPI and chart worksheets | §8C, §6 | Complete, 37 presentation worksheets built |
-| 4 | Assemble four dashboards and test interactions | §8D, §§5–7 | Pending |
+| 4 | Assemble four dashboards and test interactions | §8D, §§5–7 | In progress |
 | 5 | Verify findings and recommendations | §8E | Pending |
 | 6 | Write the one-page summary | §8F | Pending |
 | 7 | Prepare the demonstration | §8G | Pending |
@@ -38,6 +38,12 @@ These track our work in PROJECT_PLAN.md §8. VALIDATION.md tracks individual ass
 The five Canvas screenshots were not available locally. The transcription and the Word document were both read.
 
 ## Completed
+
+- Dec 16 1:31 PM. D1 Contract action verified on selection. Month-to-Month shows four matching rates, unchanged KPIs and donut. Auto-clear configured. Live reset pending.
+
+- Dec 16 1:27 PM. D1 overall insight and recommendation saved. All figures verified. Review footer font size during presentation check.
+
+- Dec 16 1:09 PM. D1 tiled header 80 px, seven original KPIs in a 120 px row, navigation placeholder and lower blank verified. Saved dashboard still uses Automatic sizing.
 
 - Dec 16 12:53 PM. Book1.twb contains all 37 planned presentation worksheets and two validation sheets. Revenue Components shows three positive charges and a refund deduction. Net $21,371,131.69.
 
@@ -162,7 +168,7 @@ The approved plan now uses a late table-calculation filter for reasons, 0–100%
 
 ## Immediate next step
 
-Step 4.1. Assemble 01 Executive Summary. During D3 testing, confirm both city sheets at N=5 and restore 10.
+Step 4.5. Confirm D1 clears to all 12 cells, then build the D2 header and category and reasons row. During D3 testing, confirm both city sheets at N=5 and restore 10.
 
 ## Handoff
 
