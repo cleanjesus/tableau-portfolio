@@ -6,7 +6,7 @@ Read this file at the start of a work session. Update it before you stop. Do not
 **Course:** CECS 450 Data Visualization, Fall 2026  
 **Due:** Wednesday, December 16, 2026, 7:00 PM  
 **Project folder:** `repos/tableau-portfolio/Final Project` inside the CECS 450 workspace  
-**Current phase:** Milestone 4 started. D1 header and KPI row verified. Fixed 1,500 × 1,000 verified. KPI text fits. Three charts placed. Dec 16 1:22 PM. Legend sidebar removed. All three D1 charts readable at 400, 560 and 524 px.
+**Current phase:** Milestone 4. D2 filter scope and Month-to-Month verified. Category highlight verified. D2 footer verified. D3 header and KPI row next.
 **Last updated:** December 16, 2026
 
 ## Milestones
@@ -39,6 +39,17 @@ The five Canvas screenshots were not available locally. The transcription and th
 
 ## Completed
 
+- Dec 16 2:21 PM. D2 footer verified in saved workbook and screenshot. All filters reset, selection cleared. Jesus accepts benchmark label cutoff.
+
+- Dec 16 2:16 PM. D2 Category Highlighting saved and tested on Competitor. Four reasons emphasized, six dimmed, shares preserved.
+
+- Dec 16 2:09 PM. All three multi-select controls scoped to six D2 sheets each. Month-to-Month screenshot matches all five category shares and ten reason shares from CSV.
+
+- Dec 16 2:01 PM. D2 three filters in 60 px row, all showing All. Saved Age Group is single-select. Controls currently affect Category only.
+
+- Dec 16 1:54 PM. Saved D2 has five rate charts 296–297 px wide in a 300 px row. Primary row 450 px, footer blank 94 px. Screenshot confirms tenure tooltip 213/2,239 = 9.51%.
+
+- Dec 16 1:48 PM. D2 fixed 1500 × 1000, header 80, controls blank 60, category and reasons row 425 high, widths 500 and 984. Lower blank 419. Reduce touching lollipop circles.
 - Dec 16 1:31 PM. D1 Contract action verified on selection. Month-to-Month shows four matching rates, unchanged KPIs and donut. Auto-clear configured. Live reset pending.
 
 - Dec 16 1:27 PM. D1 overall insight and recommendation saved. All figures verified. Review footer font size during presentation check.
@@ -168,7 +179,7 @@ The approved plan now uses a late table-calculation filter for reasons, 0–100%
 
 ## Immediate next step
 
-Step 4.5. Confirm D1 clears to all 12 cells, then build the D2 header and category and reasons row. During D3 testing, confirm both city sheets at N=5 and restore 10.
+Step 4.13. Build 03 Revenue and Geography header, four KPI row and controls placeholder. D1 live reset still pending. During D3 testing, confirm both city sheets at N=5 and restore 10.
 
 ## Handoff
 
