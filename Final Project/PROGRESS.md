@@ -6,7 +6,7 @@ Read this file at the start of a work session. Update it before you stop. Do not
 **Course:** CECS 450 Data Visualization, Fall 2026  
 **Due:** Wednesday, December 16, 2026, 7:00 PM  
 **Project folder:** `repos/tableau-portfolio/Final Project` inside the CECS 450 workspace  
-**Current phase:** Milestone 4. D2 filter scope and Month-to-Month verified. Category highlight verified. D2 footer verified. D3 header and KPI row next.
+**Current phase:** Milestone 4. D2 filter scope and Month-to-Month verified. Category highlight verified. D2 footer verified. D3 KPI row verified. Map placed. Floating legends and sibling rows verified. All four right-hand charts placed. Sidebar removed. Top 5 passed, 10 restored. Bottom row verified. San Diego City filter and map selection passed.
 **Last updated:** December 16, 2026
 
 ## Milestones
@@ -38,6 +38,22 @@ These track our work in PROJECT_PLAN.md §8. VALIDATION.md tracks individual ass
 The five Canvas screenshots were not available locally. The transcription and the Word document were both read.
 
 ## Completed
+
+- Dec 16 3:33 PM. D3 map selection highlights both city rankings and filters four detail charts. All KPIs stable. Auto-clear configured.
+
+- Dec 16 3:27 PM. D3 San Diego selection on nine sheets, both city rankings preserved. Contract and Internet Type on all 11. CSV confirms 285 customers, $738,416.01 and 64.91% churn.
+
+- Dec 16 3:14 PM. Both city sheets Fit Width at N=10. Both lower tiles 742 × 210. Footer 144 px.
+
+- Dec 16 3:08 PM. D3 map 600 × 420, four charts 442 × 210. Both dynamic titles and city sets match CSV at N=5. Both city charts still Entire View.
+
+- Dec 16 3:00 PM. D3 right column sheets in correct order, each 331 × 210 on Entire View. Status legend and parameter occupy 160 px sidebar.
+
+- Dec 16 2:55 PM. D3 title fits, legends float, two sibling horizontal rows measure 402 × 210 each. Map 1082 × 420 pending resize.
+
+- Dec 16 2:50 PM. D3 map placed in 420 px row. Saved map width 747 px, chart column 577 px, sidebar 160 px. Two horizontal containers nested in upper half.
+
+- Dec 16 2:31 PM. D3 fixed 1500 × 1000. Header 64 px, four 371 × 90 KPI sheets, filter blank 56 px. One blank below KPIs.
 
 - Dec 16 2:21 PM. D2 footer verified in saved workbook and screenshot. All filters reset, selection cleared. Jesus accepts benchmark label cutoff.
 
@@ -179,7 +195,7 @@ The approved plan now uses a late table-calculation filter for reasons, 0–100%
 
 ## Immediate next step
 
-Step 4.13. Build 03 Revenue and Geography header, four KPI row and controls placeholder. D1 live reset still pending. During D3 testing, confirm both city sheets at N=5 and restore 10.
+Step 4.22. Verify map reset and add D3 overall findings footer. N=15/20 pending. D1 live reset still pending.
 
 ## Handoff
 
