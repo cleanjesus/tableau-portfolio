@@ -2346,7 +2346,7 @@
       <layout-options>
         <title>
           <formatted-text>
-            <run>Churn Rate by Contract Type</run>
+            <run>Churn Rate by Age</run>
           </formatted-text>
         </title>
       </layout-options>
@@ -2413,13 +2413,13 @@
             <reference-line axis-column='[federated.0rgssjs1yn8d8z1gwqasp05xhyrz].[usr:Calculation_1476447086481409:qk]' enable-instant-analytics='true' formula='min' id='refline0' label='Company Average: &lt;Value&gt;' label-type='custom' scope='per-table' value-column='[federated.0rgssjs1yn8d8z1gwqasp05xhyrz].[min:Calculation_1476447098359817:qk]' z-order='1' />
             <customized-tooltip>
               <formatted-text>
-                <run fontcolor='#757575'>Contract:&#9;</run>
+                <run fontcolor='#757575'>Age Group:&#9;</run>
                 <run bold='true'><![CDATA[<[federated.0rgssjs1yn8d8z1gwqasp05xhyrz].[none:Calculation_1476447092809731:nk]>]]></run>
                 <run>Æ&#10;</run>
-                <run fontcolor='#757575'>Distinct count of Customer ID:&#9;</run>
+                <run fontcolor='#757575'>Total Customers:&#9;</run>
                 <run bold='true'><![CDATA[<[federated.0rgssjs1yn8d8z1gwqasp05xhyrz].[ctd:Customer ID:qk]>]]></run>
                 <run>Æ&#10;</run>
-                <run fontcolor='#757575'>Chuned Customers:&#9;</run>
+                <run fontcolor='#757575'>Churned Customers:&#9;</run>
                 <run bold='true'><![CDATA[<[federated.0rgssjs1yn8d8z1gwqasp05xhyrz].[sum:Calculation_1476447086239744:qk]>]]></run>
                 <run>Æ&#10;</run>
                 <run fontcolor='#757575'>Churn Rate:&#9;</run>
@@ -5580,16 +5580,6 @@
       </cards>
       <viewpoint>
         <zoom type='entire-view' />
-        <selection-collection>
-          <node-selection select-tuples='false'>
-            <oriented-node-reference orientation='horizontal'>
-              <node-reference>
-                <axis>[federated.0rgssjs1yn8d8z1gwqasp05xhyrz].[usr:Calculation_1476447086481409:qk]</axis>
-              </node-reference>
-              <page-reference />
-            </oriented-node-reference>
-          </node-selection>
-        </selection-collection>
         <highlight>
           <color-one-way>
             <field>[federated.0rgssjs1yn8d8z1gwqasp05xhyrz].[none:Calculation_1476447092809731:nk]</field>
