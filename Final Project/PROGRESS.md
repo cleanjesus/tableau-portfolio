@@ -1,0 +1,104 @@
+# Progress
+
+Read this file at the start of a work session. Update it before you stop. Do not mark a Tableau task complete until the workbook shows it and `VALIDATION.md` has evidence.
+
+**Student:** Jesus Santiago  
+**Course:** CECS 450 Data Visualization, Fall 2026  
+**Due:** Wednesday, December 16, 2026, 7:00 PM  
+**Project folder:** `repos/tableau-portfolio/Final Project` inside the CECS 450 workspace  
+**Current phase:** Milestone 2 in progress. Start by restoring the full customer baseline.  
+**Last updated:** December 15, 2026
+
+## Milestones
+
+These track our work in PROJECT_PLAN.md §8. VALIDATION.md tracks individual assignment requirements.
+
+| # | Work | Plan | Status |
+| --- | --- | --- | --- |
+| 1 | Connect data and validate totals | §8A, §10 | Passed baseline and city checks |
+| 2 | Clean fields and verify calculations | §8B, §4 | In progress |
+| 3 | Build KPI and chart worksheets | §8C, §6 | Pending |
+| 4 | Assemble four dashboards and test interactions | §8D, §§5–7 | Pending |
+| 5 | Verify findings and recommendations | §8E | Pending |
+| 6 | Write the one-page summary | §8F | Pending |
+| 7 | Prepare the demonstration | §8G | Pending |
+| 8 | Package, reopen, audit and submit | §8H | Pending |
+
+## How to use the other files
+
+| File | Role |
+| --- | --- |
+| `AGENTS.md` | Short orientation and earlier decisions. Do not overwrite it. Where it is thinner than the plan, follow the plan |
+| `PROJECT_PLAN.md` | Build specification: architecture, formulas, chart specs, design system, build order |
+| `VALIDATION.md` | Requirement matrix. Status stays Planned until a live check |
+| `instructions/Canvas.md` | Primary assignment blueprint (transcription) |
+| `instructions/Final Project Guidelines.docx` | Supplementary minimum-requirements checklist |
+| `data/` | Original CSVs. Do not edit them |
+
+The five Canvas screenshots were not available locally. The transcription and the Word document were both read.
+
+## Completed
+
+- Dec 15 Los Angeles screenshot on ZZ Validation matched both counts of 293, 78 churned, 26.62%, 2,314,223 residents and $852,725.23. Currency formatting confirmed.
+
+- Read `AGENTS.md`, the Canvas transcription, and the Word guidelines (docx text matches `Guidelines.txt`).
+- Profiled all three CSVs. Did not modify them.
+- Chose the four-dashboard architecture and the worksheet list.
+- Wrote `PROJECT_PLAN.md`, `VALIDATION.md`, and this file.
+- Confirmed these unfiltered totals, which the first Tableau sheet must reproduce:
+  - 7,043 customers; 4,720 stayed; 1,869 churned; 454 joined
+  - Churn rate 1,869 / 7,043 = 26.54%
+  - Total revenue $21,371,131.69
+  - All 1,626 customer ZIP codes match the population file
+  - 45 population ZIP codes have no customers
+  - Served-ZIP population 33,556,890
+  - Wrong population if summed on customer rows: 155,929,226
+
+## Current phase
+
+Jesus builds in Tableau. The assistant guides one milestone at a time and waits for confirmation. Record observed results in VALIDATION.md before advancing. Dec 15 screenshot of ZZ Validation confirms 1,869 churned, 26.54% churn, population 33,556,890 and rounded revenue 21,371,132. Dictionary and both analytical tables visible. Dec 15 follow-up screenshots confirm COUNT and COUNTD both 7,043, text ZIP keys, Many customers to One population ZIP, Some records match on both sides.
+
+The approved plan now uses a late table-calculation filter for reasons, 0–100% axes, independent D3 revenue KPIs, labeled overall insights, verified ZIP cardinality, no assumed quarter or year, one filter matrix in §7, and layout checks in §5. These are specification changes only.
+
+## Not started
+
+- Remaining calculations after Churn Flag and Churn Rate
+- Dashboard worksheets and all four dashboards
+- Filters, parameter, actions, tooltips, navigation, formatting
+- Packaged workbook `Santiago_Jesus_CECS450_FinalProject.twbx`
+- One-page written summary
+- Live demonstration
+
+## Decisions already made
+
+- Canvas is the page blueprint. The Word list is an additional minimum. Both get satisfied.
+- Four dashboards: Executive Summary, Churn Analysis, Revenue and Geography, Customers and Services.
+- Churn rate denominator includes Joined customers. The KPI says so.
+- Tenure bands are 1–3, 4–12, 13–24, 25–48, and 49–72 months. The 1–3 band is captioned so it is not read as “57% of new customers leave.”
+- Age bands are Under 30, 30–44, 45–59, and 60+.
+- 120 negative monthly charges stay in the file. `Valid Monthly Charge` nulls them out of charge charts only.
+- Population is related at ZIP grain, never summed off duplicated customer rows.
+- Offer and referrals are analyzed and intentionally not charted.
+- Phone, streaming, backup, and device protection are analyzed and do not get their own charts. Service charts are internet type, online security, and premium tech support.
+- Customer Status is not a dashboard quick filter.
+- One donut only. Contract on page 1 is a bar. The lollipop is the top-10 reason chart.
+- No fifth dashboard, no slide deck, no forecast, no handmade geographic regions.
+- Displayed findings and recommendations are F1–F5 and recommendations 1–3 in the plan. The summary uses F1–F3 and recommendation 1, with San Diego as a local consideration in the offer test.
+
+## Corrections to keep in mind
+
+`AGENTS.md` is still right that every customer ZIP matches the population file. The fuller fact: customer ZIPs are 1,626, population ZIPs are 1,671, and 45 population ZIPs are unused. `AGENTS.md` does not mention the 120 negative monthly charges. Trust `PROJECT_PLAN.md` section 2 for those two facts.
+
+## Blockers
+
+- None technical. Restore the full view before checking calculated fields.
+- Deadline is the day after this plan.
+- Screenshot pixels were not rechecked. If a screenshot contradicts the transcription, the screenshot wins.
+
+## Immediate next step
+
+Remove only City from ZZ Validation. Verify 7,043 customers and $21,371,131.69 to cents. Add Valid Monthly Charge as AVG ($64.79) and COUNT (6,923). Keep all customer records. Wait for confirmation.
+
+## Handoff
+
+Read AGENTS.md and this file, then the relevant plan section. Preserve source files. After Jesus confirms each milestone record evidence and next steps in the two trackers. A baseline check does not complete a dashboard KPI or a map. Continue through §8 one milestone at a time only after confirmation.

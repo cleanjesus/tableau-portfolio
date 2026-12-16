@@ -1,0 +1,114 @@
+Final Project Guidelines: Interactive Customer Churn Dashboard in Tableau
+Project Objective
+The objective of this final project is to design and develop a comprehensive, interactive dashboard in Tableau that enables users to explore customer characteristics, identify factors associated with customer churn, analyze service usage, and evaluate business and revenue performance.
+Your dashboard should demonstrate your ability to prepare data, perform exploratory data analysis, select appropriate visualizations, communicate meaningful insights, and develop an interactive business intelligence solution.
+Nine Minimum Project Requirements
+1. Data Preparation and Preprocessing
+	•	Import the provided dataset into Tableau.
+	•	Identify and appropriately handle missing values, duplicates, and inconsistent records.
+	•	Verify and correct data types.
+	•	Create necessary calculated fields and measures.
+	•	Ensure that the dataset is properly structured for analysis.
+2. Exploratory Data Analysis (EDA)
+	•	Create at least three visualizations to explore the dataset.
+	•	Analyze the distribution of numerical variables, such as age, tenure, monthly charges, and total charges.
+	•	Explore categorical variables, such as gender, marital status, and contract type.
+	•	Use appropriate visualization techniques, such as histograms, scatter plots, box plots, and bar charts.
+	•	Identify meaningful patterns, relationships, or potential outliers.
+3. Customer Churn Analysis
+	•	Create a visualization showing the distribution of customer status (Churned, Stayed, and Joined).
+	•	Create a visualization showing the distribution of churn categories or reasons.
+	•	Calculate and display the overall customer churn rate as a Key Performance Indicator (KPI).
+	•	Analyze the relationship between customer churn and at least two other variables.
+For example:
+\[ \text{Churn Rate}= \frac{\text{Number of Churned Customers}} {\text{Total Number of Customers}}\times100 \]
+Clearly define the customer population included in your denominator.
+4. Geographic Analysis
+	•	Create at least one interactive geographic map.
+	•	Visualize customer distribution across cities, ZIP codes, or geographic regions.
+	•	Use latitude and longitude or Tableau's geographic roles to display customer locations.
+	•	Use color or size to represent customer count, churn rate, or revenue.
+	•	Include geographic filters that allow users to explore specific locations.
+5. Customer Demographic Analysis
+Create at least three visualizations analyzing customer demographic characteristics, such as:
+	•	Gender distribution.
+	•	Age distribution.
+	•	Marital status.
+	•	Number of dependents.
+	•	Relationship between demographic characteristics and customer churn.
+The analysis should help viewers understand which demographic groups are more likely to experience customer churn.
+6. Service Usage Analysis
+Create at least three visualizations examining customer service usage, such as:
+	•	Internet service types.
+	•	Phone service and multiple lines.
+	•	Streaming television, movies, and music.
+	•	Online security and online backup.
+	•	Device protection and technical support.
+	•	Relationship between service subscriptions and customer churn.
+Your analysis should help identify whether particular services are associated with higher or lower customer churn rates.
+7. Customer Billing and Charges Analysis
+Create at least three visualizations examining customer billing and payment characteristics, such as:
+	•	Monthly charges and total charges.
+	•	Payment methods.
+	•	Contract types.
+	•	Paperless billing.
+	•	Relationship between monthly charges and customer churn.
+	•	Relationship between contract duration and customer retention.
+Include interactive filters that allow users to compare billing characteristics across different customer groups.
+8. Revenue and Business Performance Analysis
+	•	Calculate and display total revenue.
+	•	Analyze total charges, total refunds, and other available revenue-related variables.
+	•	Compare revenue across customer groups, service types, or contract types.
+	•	Analyze revenue associated with churned customers.
+	•	Create a time-series visualization of revenue if appropriate date variables are available. Otherwise, analyze revenue by customer tenure or another meaningful dimension.
+Include relevant financial KPIs that provide insights into overall business performance.
+9. Interactive Dashboard Design and Data Storytelling
+Combine your visualizations into one or more professionally designed, interactive Tableau dashboards.
+Your final dashboard must include:
+	•	A clear and descriptive dashboard title.
+	•	At least four KPI indicators.
+	•	At least three interactive filters.
+	•	At least one dashboard filter or highlight action that connects multiple visualizations.
+	•	Informative and customized tooltips.
+	•	Consistent colors, fonts, labels, and formatting.
+	•	A logical layout that allows users to navigate and interpret the information easily.
+	•	At least five meaningful analytical findings supported by your visualizations.
+	•	At least three actionable business recommendations based on your findings.
+Minimum Requirements Summary
+Requirement
+Minimum expectation
+1. Data preparation
+Cleaned dataset and calculated fields
+2. Exploratory data analysis
+3 visualizations
+3. Customer churn analysis
+2 visualizations, churn KPI, and comparative analysis
+4. Geographic analysis
+1 interactive map
+5. Customer demographics
+3 visualizations
+6. Service usage analysis
+3 visualizations
+7. Billing and charges analysis
+3 visualizations
+8. Revenue analysis
+2 visualizations and revenue KPIs
+9. Dashboard design and storytelling
+4 KPIs, 3 filters, 1 dashboard action, 5 findings, and 3 recommendations
+Final Project Deliverables
+Students must submit the following:
+Deliverable
+Description
+Tableau workbook
+A packaged Tableau workbook (.twbx) containing all worksheets, dashboards, and necessary data.
+Final interactive dashboard
+One or more fully functional dashboards covering all nine project requirements.
+Project summary
+A brief explanation of the analytical approach, major findings, and business recommendations.
+Final presentation
+A demonstration of the dashboard, its interactive features, and the most important analytical findings.
+General Expectations
+Students are encouraged to go beyond the minimum requirements by incorporating advanced Tableau features, such as parameters, Level of Detail (LOD) expressions, dynamic titles, advanced calculated fields, and additional dashboard actions.
+Students have the flexibility to select appropriate chart types and organize their dashboards creatively, provided that all nine minimum requirements are satisfied.
+The primary goal of this project is not simply to create visualizations, but to transform raw data into meaningful, interactive, and actionable business insights.
+
