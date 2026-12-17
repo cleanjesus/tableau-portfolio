@@ -11046,8 +11046,8 @@ Average Tenure (Months):	<[federated.0rgssjs1yn8d8z1gwqasp05xhyrz].[avg:Tenure i
         <devicelayout auto-generated='true' name='Phone'>
           <size maxheight='1850' minheight='1850' sizing-mode='vscroll' />
           <zones>
-            <zone h='100000' id='116' type-v2='layout-basic' w='100000' x='0' y='0'>
-              <zone h='98400' id='115' param='vert' type-v2='layout-flow' w='98934' x='533' y='800'>
+            <zone h='100000' id='118' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='98400' id='117' param='vert' type-v2='layout-flow' w='98934' x='533' y='800'>
                 <zone forceUpdate='true' h='8000' id='7' type-v2='text' w='51334' x='533' y='800'>
                   <formatted-text>
                     <run fontcolor='#606b76' fontname='Tableau Bold' fontsize='20'>Telecom Customer Retention | Executive Summary</run>
@@ -11363,8 +11363,8 @@ Average Tenure (Months):	<[federated.0rgssjs1yn8d8z1gwqasp05xhyrz].[avg:Tenure i
         <devicelayout auto-generated='true' name='Phone'>
           <size maxheight='2350' minheight='2350' sizing-mode='vscroll' />
           <zones>
-            <zone h='100000' id='99' type-v2='layout-basic' w='100000' x='0' y='0'>
-              <zone h='98400' id='98' param='vert' type-v2='layout-flow' w='98934' x='533' y='800'>
+            <zone h='100000' id='101' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='98400' id='100' param='vert' type-v2='layout-flow' w='98934' x='533' y='800'>
                 <zone forceUpdate='true' h='8000' id='6' type-v2='text' w='51600' x='533' y='800'>
                   <formatted-text>
                     <run fontcolor='#606b76' fontname='Tableau Bold' fontsize='20'>Telecom Customer Retention | Churn Analysis</run>
@@ -11756,8 +11756,8 @@ Average Tenure (Months):	<[federated.0rgssjs1yn8d8z1gwqasp05xhyrz].[avg:Tenure i
         <devicelayout auto-generated='true' name='Phone'>
           <size maxheight='2650' minheight='2650' sizing-mode='vscroll' />
           <zones>
-            <zone h='100000' id='97' type-v2='layout-basic' w='100000' x='0' y='0'>
-              <zone h='98400' id='96' param='vert' type-v2='layout-flow' w='98934' x='533' y='800'>
+            <zone h='100000' id='99' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='98400' id='98' param='vert' type-v2='layout-flow' w='98934' x='533' y='800'>
                 <zone h='6400' id='6' type-v2='text' w='51600' x='533' y='800'>
                   <formatted-text>
                     <run fontcolor='#606b76' fontname='Tableau Bold' fontsize='20'>Telecom Customer Retention | Revenue and Geography</run>
@@ -13354,7 +13354,7 @@ Average Tenure (Months):	<[federated.0rgssjs1yn8d8z1gwqasp05xhyrz].[avg:Tenure i
           <zoom type='entire-view' />
         </viewpoint>
       </viewpoints>
-      <active id='22' />
+      <active id='-1' />
       <simple-id uuid='{6916333B-9CE0-48E1-ADE5-DA4D4A51FD4C}' />
     </window>
   </windows>

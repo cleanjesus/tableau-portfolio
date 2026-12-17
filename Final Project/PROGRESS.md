@@ -6,7 +6,7 @@ Read this file at the start of a work session. Update it before you stop. Do not
 **Course:** CECS 450 Data Visualization, Fall 2026  
 **Due:** Wednesday, December 16, 2026, 7:00 PM  
 **Project folder:** `repos/tableau-portfolio/Final Project` inside the CECS 450 workspace  
-**Current phase:** Milestone 4. D2 filter scope and Month-to-Month verified. Category highlight verified. D2 footer verified. D3 KPI row verified. Map placed. Floating legends and sibling rows verified. All four right-hand charts placed. Sidebar removed. Top 5 passed, 10 restored. Bottom row verified. San Diego City filter, map selection, reset and footer verified. D4 built and rendered in Telecom-Retention-Final.twbx. Continue in that package. Live filter checks pending.
+**Current phase:** Submission package and written summary assembled. Navigation saved on all four dashboards. Final live interaction checks, report pagination, and Canvas upload remain unconfirmed.
 **Last updated:** December 16, 2026
 
 ## Milestones

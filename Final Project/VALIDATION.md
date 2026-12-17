@@ -175,3 +175,7 @@ These are tests for existing rows. Keep them pending until Jesus confirms the li
 Use Telecom-Retention-Final.twbx. Tableau Public reported a successful open and finished rendering 04 Customers and Services using packaged extracts. The archive passed integrity checks and includes all three CSVs and three Hyper extracts. The first three dashboard definitions match Book1.twb. The fourth contains nine distinct sheets. Contract targets all nine and Age Group targets eight, leaving the histogram available for comparison. Both filter groups are confined to D4.
 
 The customer CSV confirms churn among internet customers with and without online security (14.61% and 41.77%) and premium support (15.17% and 41.64%). The footer labels these findings as unfiltered and acknowledges tenure differences. Visual inspection, live filter changes and resets remain unverified because the Tableau accessibility window timed out.
+
+## Submission package — December 16, 2026
+
+Jesus confirmed Tableau opened the repaired package without errors. A subsequent Tableau save reintroduced temporary CSV links. The submission package was repacked from that latest save with three embedded CSVs and three embedded extracts. Archive integrity and extract references passed checks. It retains 39 worksheets, four dashboards, 12 navigation buttons, and four dashboard actions. Report.docx contains the business question, approach, three findings, recommendation, calculated fields, and interactions. Report pagination and a complete live click-through remain unverified.
