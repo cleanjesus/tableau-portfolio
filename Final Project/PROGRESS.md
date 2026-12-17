@@ -6,7 +6,7 @@ Read this file at the start of a work session. Update it before you stop. Do not
 **Course:** CECS 450 Data Visualization, Fall 2026  
 **Due:** Wednesday, December 16, 2026, 7:00 PM  
 **Project folder:** `repos/tableau-portfolio/Final Project` inside the CECS 450 workspace  
-**Current phase:** Milestone 4. D2 filter scope and Month-to-Month verified. Category highlight verified. D2 footer verified. D3 KPI row verified. Map placed. Floating legends and sibling rows verified. All four right-hand charts placed. Sidebar removed. Top 5 passed, 10 restored. Bottom row verified. San Diego City filter, map selection, reset and footer verified. D4 next.
+**Current phase:** Milestone 4. D2 filter scope and Month-to-Month verified. Category highlight verified. D2 footer verified. D3 KPI row verified. Map placed. Floating legends and sibling rows verified. All four right-hand charts placed. Sidebar removed. Top 5 passed, 10 restored. Bottom row verified. San Diego City filter, map selection, reset and footer verified. D4 built and rendered in Telecom-Retention-Final.twbx. Continue in that package. Live filter checks pending.
 **Last updated:** December 16, 2026
 
 ## Milestones
@@ -38,6 +38,8 @@ These track our work in PROJECT_PLAN.md §8. VALIDATION.md tracks individual ass
 The five Canvas screenshots were not available locally. The transcription and the Word document were both read.
 
 ## Completed
+
+- December 16. Built 04 Customers and Services in Telecom-Retention-Final.twbx with nine charts and two filters. Tableau confirmed rendering. Book1.twb remains the D1–D3 baseline.
 
 - Dec 16 3:41 PM. D3 reset screenshot and saved footer verified. Top N 10. Book1.twb tracked at 8ba6bee, matching local origin/main.
 
@@ -197,7 +199,7 @@ The approved plan now uses a late table-calculation filter for reasons, 0–100%
 
 ## Immediate next step
 
-Step 4.23. Build 04 Customers and Services header, filter placeholder and demographics row. N=15/20 pending. D1 live reset still pending.
+Check D4 visually and test Contract and Age Group, then reset both. Continue with cross-dashboard navigation and QA. N=15/20 pending. D1 live reset still pending.
 
 ## Handoff
 
