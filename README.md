@@ -27,7 +27,10 @@ The view covers 7,043 customers. The company-wide churn rate is 26.5%. Month-to-
 
 ## Previews
 
-[![Telecom Customer Retention](telecom-customer-retention/images/01-executive-summary.png)](https://public.tableau.com/views/TelecomCustomerChurn_17974778777040/01ExecutiveSummary)
+[![Telecom Customer Retention: Executive Summary](telecom-customer-retention/images/01-executive-summary.png)](https://public.tableau.com/views/TelecomCustomerChurn_17974778777040/01ExecutiveSummary)
+[![Telecom Customer Retention: Churn Analysis](telecom-customer-retention/images/02-churn-analysis.png)](https://public.tableau.com/views/TelecomCustomerChurn_17974778777040/02ChurnAnalysis)
+[![Telecom Customer Retention: Revenue and Geography](telecom-customer-retention/images/03-revenue-geography.png)](https://public.tableau.com/views/TelecomCustomerChurn_17974778777040/03RevenueandGeography)
+[![Telecom Customer Retention: Customers and Services](telecom-customer-retention/images/04-customers-services.png)](https://public.tableau.com/views/TelecomCustomerChurn_17974778777040/04CustomersandServices)
 [![Superstore 2014 Results](superstore-sales/images/dashboard.png)](superstore-sales)
 [![Titanic Passenger Analysis](titanic-survival/images/dashboard.png)](titanic-survival)
 [![Superstore Sales and Profit Overview](dark-mode-superstore/images/dashboard.png)](dark-mode-superstore)
